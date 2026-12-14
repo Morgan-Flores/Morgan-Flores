@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 
-- 🔭 I’m currently working on exploring different ML modules
+- 🔭 I’m currently working on exploring different ML models
 - 🌱 I’m currently learning SQL
 - 👯 I’m looking to collaborate on the up and coming healthcare scene
 - 🤔 I’m looking for help with any of the above
